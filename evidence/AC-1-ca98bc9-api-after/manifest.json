@@ -1,0 +1,23 @@
+{
+ "ac": "AC-1",
+ "kind": "unit",
+ "platform": "api",
+ "label": "after",
+ "commit": "ca98bc9012a5113a2eb6b73f9ff6e69cdac66209",
+ "dirty": false,
+ "verdict": "pass",
+ "files": [
+  "output.txt"
+ ],
+ "env": "test",
+ "command": [
+  "/tmp/factory/venv-smoke/bin/python",
+  "-m",
+  "pytest",
+  "-q",
+  "-p",
+  "no:cacheprovider",
+  "tests/test_greet.py::test_goodbye"
+ ],
+ "exit": 0
+}
