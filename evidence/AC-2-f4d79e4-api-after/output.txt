@@ -1,0 +1,4 @@
+$ /tmp/factory/venv-smoke/bin/python -m greet
+usage: python -m greet shout NAME
+
+exit 2

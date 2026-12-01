@@ -1,0 +1,4 @@
+$ /tmp/factory/venv-smoke/bin/python -m greet shout Ana
+HELLO, ANA!
+
+exit 0

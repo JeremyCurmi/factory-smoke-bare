@@ -1,0 +1,28 @@
+{
+ "ac": "AC-2",
+ "kind": "local-stack",
+ "platform": "api",
+ "label": "after",
+ "commit": "f4d79e414b49c6e287a4a42733fcac3d1d17cf79",
+ "dirty": false,
+ "verdict": "pass",
+ "files": [
+  "output.txt"
+ ],
+ "env": "local",
+ "command": [
+  "/tmp/factory/venv-smoke/bin/python",
+  "-m",
+  "greet"
+ ],
+ "exit": 2,
+ "expected_exit": 2,
+ "services": [
+  {
+   "repo": "JeremyCurmi/factory-smoke-bare",
+   "ref": "factory/JER-323",
+   "sha": "f4d79e414b49c6e287a4a42733fcac3d1d17cf79",
+   "via": "src"
+  }
+ ]
+}
