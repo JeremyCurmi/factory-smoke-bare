@@ -1,0 +1,24 @@
+{
+ "ac": "AC-1",
+ "kind": "unit",
+ "platform": "api",
+ "label": "after",
+ "commit": "4e425ca852f4736a53f96572afc342ae207babf7",
+ "dirty": false,
+ "verdict": "pass",
+ "files": [
+  "output.txt"
+ ],
+ "env": "test",
+ "command": [
+  "/tmp/factory-venv-JER-322/bin/python",
+  "-m",
+  "pytest",
+  "-q",
+  "-p",
+  "no:cacheprovider",
+  "tests/test_greet.py::test_shout"
+ ],
+ "exit": 0,
+ "expected_exit": 0
+}

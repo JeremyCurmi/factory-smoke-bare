@@ -1,0 +1,5 @@
+$ /tmp/factory-venv-JER-322/bin/python -m pytest -q -p no:cacheprovider tests/test_greet.py::test_shout
+.                                                                        [100%]
+1 passed in 0.00s
+
+exit 0
