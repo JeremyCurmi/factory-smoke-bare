@@ -7,3 +7,7 @@ def test_hello():
 
 def test_goodbye():
     assert greet.goodbye("Ana") == "Goodbye, Ana!"
+
+
+def test_shout():
+    assert greet.shout("Ana") == "HELLO, ANA!"

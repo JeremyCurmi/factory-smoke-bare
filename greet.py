@@ -7,3 +7,7 @@ def hello(name: str) -> str:
 
 def goodbye(name: str) -> str:
     return f"Goodbye, {name}!"
+
+
+def shout(name: str) -> str:
+    return hello(name).upper()
